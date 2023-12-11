@@ -5,11 +5,17 @@ Welcome to the wiki!
 **DWL**
 ```bash
 # Arch Linux Dwl Wayland Installation
-$  sudo pacman -S git wofi libinput wayland wlroots wayland-protocols ranger
+$ sudo pacman -S git wget wofi libinput wayland wlroots wayland-protocols ranger foot
 ```
 
 **DWM**
 ```bash
 # Arch Linux Dwm Xorg Installation
-$  sudo pacman -S git wget xorg xorg-server xorg-xinit libx11-dev libxft-dev libharfbuzz-dev libxinerama-dev ranger
+$ sudo pacman -S git wget xorg xorg-server xorg-xinit libx11-dev libxft-dev libharfbuzz-dev libxinerama-dev ranger rofi alacrity
+```
+
+**Bspwm**
+```bash
+# Arch Linux Bspwm Xorg Installation
+$ sudo pacman -S git wget xorg xorg-server xorg-xinit bspwm sxhkd ranger rofi kitty
 ```
