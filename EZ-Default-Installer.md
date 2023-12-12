@@ -5,6 +5,7 @@ Welcome to the Installer!
 <details>
 <summary><b>Arch Installer</b></summary>
 
+
 **WayFire**
 ```bash
 # Arch Linux WayFire Wayland Installation
