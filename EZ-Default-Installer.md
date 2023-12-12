@@ -5,7 +5,7 @@ Welcome to the Installer!
 **WayFire**
 ```bash
 # Arch Linux WayFire Wayland Installation
-$ sudo pacman -S wayland-protocols wayland xwayland foot wofi ranger wget git wlroots libinput freetype wayfire vim
+$ sudo pacman -S wayland-protocols wayland xwayland foot wofi ranger wget git wlroots libinput freetype vim
 ```
 
 **DWL**
