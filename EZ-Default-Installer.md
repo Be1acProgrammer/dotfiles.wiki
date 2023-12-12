@@ -5,7 +5,7 @@ Welcome to the Installer!
 **DWL**
 ```bash
 # Arch Linux Dwl Wayland Installation
-$ sudo pacman -S git wget wofi libinput wayland wlroots wayland-protocols ranger foot cargo
+$ sudo pacman -S git wget wofi libinput wayland wlroots wayland-protocols ranger foot cargo xwayland 
 ```
 
 **DWM**
@@ -24,3 +24,10 @@ $ sudo pacman -S git wget xorg xorg-server xorg-xinit bspwm sxhkd ranger rofi ki
 ```bash
 # Arch Linux Awesomewm Xorg Installation
 $ sudo pacman -S git wget xorg xorg-server xorg-xinit awesome rofi alacritty feh ranger
+```
+
+**WayFire**
+```bash
+# Arch Linux WayFire Wayland Installation
+$ sudo pacman -S wayland-protocols wayland xwayland foot wofi ranger wget git wlroots libinput freetype
+```
