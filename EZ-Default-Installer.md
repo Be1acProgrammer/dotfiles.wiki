@@ -2,6 +2,12 @@ Welcome to the Installer!
 
 * This is the easy installer for new users…
 
+**WayFire**
+```bash
+# Arch Linux WayFire Wayland Installation
+$ sudo pacman -S wayland-protocols wayland xwayland foot wofi ranger wget git wlroots libinput freetype
+```
+
 **DWL**
 ```bash
 # Arch Linux Dwl Wayland Installation
@@ -24,10 +30,4 @@ $ sudo pacman -S git wget xorg xorg-server xorg-xinit bspwm sxhkd ranger rofi ki
 ```bash
 # Arch Linux Awesomewm Xorg Installation
 $ sudo pacman -S git wget xorg xorg-server xorg-xinit awesome rofi alacritty feh ranger
-```
-
-**WayFire**
-```bash
-# Arch Linux WayFire Wayland Installation
-$ sudo pacman -S wayland-protocols wayland xwayland foot wofi ranger wget git wlroots libinput freetype
 ```
