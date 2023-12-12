@@ -2,6 +2,9 @@ Welcome to the Installer!
 
 * This is the easy installer for new users…
 
+<details>
+<summary><b>Arch Installer</b></summary>
+
 **WayFire**
 ```bash
 # Arch Linux WayFire Wayland Installation
@@ -37,3 +40,5 @@ $ sudo pacman -S git wget xorg xorg-server xorg-xinit awesome rofi alacritty feh
 # Arch Linux I3 Xorg Installation
 $ sudo pacman -S i3wm alacritty ranger pcmanfm git wget nano
 ```
+
+</details>
