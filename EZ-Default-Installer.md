@@ -1,4 +1,4 @@
-Welcome to the wiki!
+Welcome to the Installer!
 
 * This is the easy installer for new users…
 
